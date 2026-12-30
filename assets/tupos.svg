@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+<defs><clipPath id="tile"><rect width="100" height="100" rx="16"/></clipPath></defs>
+<g clip-path="url(#tile)">
+<path fill="#f9e8c6" d="M0 0H100V100H0z"/><circle cx="76" cy="26" r="18" fill="#ff521f"/>
+<path fill="#91bbaa" d="M0 70L100 55V100H0Z"/><path fill="#28766d" d="M0 85L100 71V100H0Z"/><path fill="#042326" d="M28 22H77Q81 22 80 27L73 61Q72 65 68 65H19Q15 65 16 60L23 26Q24 22 28 22Z"/><path fill="#f9e8c6" d="M29 28H74L67 57H22Z"/><path fill="#28766d" d="M32 32H52L48 52H28Z"/><path fill="#ff521f" d="M56 32H69L68 36H55ZM54 40H67L66 43H53ZM52 47H65L64 52H51Z"/><path fill="#042326" d="M36 65H52L49 72H58V75H26V72H33ZM15 77H66V88H15Z"/><path fill="#f9e8c6" d="M33 80H48V83H33Z"/><path fill="#f9e8c6" d="M64 57H88V89L84 86L80 89L76 86L72 89L68 86L64 89Z"/><path fill="#042326" d="M68 62H84V65H68ZM68 69H80V72H68ZM68 76H84V80H68Z"/>
+</g></svg>
