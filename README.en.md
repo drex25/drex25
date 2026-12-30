@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://itsdrex.dev/"><img src="./assets/web.svg" width="15" height="15" align="absmiddle" alt="" />&nbsp;Portfolio</a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/drexler-wilvins-sylvain-3627211b0/"><img src="./assets/linkedin.svg" width="15" height="15" align="absmiddle" alt="" />&nbsp;LinkedIn</a>
+  <a href="https://www.linkedin.com/in/sylvain-drexler/"><img src="./assets/linkedin.svg" width="15" height="15" align="absmiddle" alt="" />&nbsp;LinkedIn</a>
   &nbsp;
   <a href="mailto:contacto@itsdrex.dev"><img src="./assets/mail.svg" width="15" height="15" align="absmiddle" alt="" />&nbsp;Email</a>
   &nbsp;
