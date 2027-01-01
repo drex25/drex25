@@ -10,16 +10,16 @@
   <a href="./README.md"><img src="./assets/lang.svg" width="15" height="15" align="absmiddle" alt="" />&nbsp;ES</a>
 </p>
 
-I’m a **tech lead at TSGroup** based in Posadas, Argentina. My team and I build the [Misiones tax agency portal](https://atmisiones.gob.ar/) and the provincial [tourism tax platform](https://turismo.atmisiones.gob.ar/).
+I’m a **Tech Lead at TSGroup** based in Posadas, Argentina. I lead an agile team and coach developers on using AI to write specifications and review code.
 
-At [**DBTEK**](https://dbtek.dev/), I build custom software for clients and work on our own product, **TuPOS**.
+As a **Full Stack & WordPress Developer**, I built a custom plugin and customized a Divi child theme for the [Misiones tax agency portal](https://atmisiones.gob.ar/). I also built the provincial [tourism tax platform](https://turismo.atmisiones.gob.ar/).
 
-## Selected work at DBTEK
+## Selected projects
 
 <img src="./assets/cnpm.svg" alt="" width="56" height="56" align="left" />
 
 **[Misiones College of Notaries](https://gestion.cnpm.org.ar/)**<br />
-We brought notarial filings, invoicing and payments into one system.<br />
+Notaries can request official notarial paper and handle procedures online.<br />
 <sub>React · TypeScript · Laravel · PostgreSQL · Docker</sub>
 
 <img src="./assets/diario.svg" alt="" width="56" height="56" align="left" />
@@ -34,13 +34,14 @@ The server response time dropped from **about 900 ms to 177 ms**.<br />
 A point of sale system with inventory tracking, ARCA invoicing and offline sales.<br />
 <sub>React · Laravel · Tailwind CSS · MySQL</sub>
 
-[My portfolio](https://itsdrex.dev/#projects) &nbsp; · &nbsp; [DBTEK case studies](https://dbtek.dev/#proyectos)
+[My portfolio](https://itsdrex.dev/#projects)
 
 ## Technologies
 
 **Frontend** &nbsp; React · TypeScript · Svelte · SvelteKit · Tailwind CSS<br />
 **Backend** &nbsp; Laravel · PHP · Node.js · PostgreSQL · MySQL<br />
-**CMS & e-commerce** &nbsp; WordPress · WooCommerce · Shopify<br />
+**WordPress** &nbsp; Divi · LearnDash · ACF · WP-CLI<br />
+**E-commerce** &nbsp; WooCommerce · Shopify<br />
 **DevOps** &nbsp; Docker · Git · AWS
 
 <p align="center">
